@@ -1,35 +1,27 @@
 # Pixel Studio — Python Image Editor
 
-**A desktop image-editing application built with Python, Tkinter, and Pillow.**
-
-Pixel Studio provides a graphical interface for opening images, adjusting common image properties, applying filters, adding text, and saving edited images.
+A desktop image editor built with Python, Tkinter, and Pillow.
 
 ## Features
-
-- Open an image from the local filesystem.
+- Open local images.
 - Adjust brightness, contrast, blur, and sharpness.
 - Apply image filters/effects.
-- Add text overlays.
-- Save the edited image to a selected location.
-- Desktop interface implemented with Tkinter.
+- Add text overlays and choose text color.
+- Save edited images.
 
 ## Requirements
-
 - Python 3.9+
-- Tkinter (usually included with standard Python distributions; Linux may require a separate Tk package)
-- Pillow
+- Tkinter (may require a separate OS package on Linux).
+- Pillow.
 
-## Installation
-
+## Setup
 ```bash
 git clone https://github.com/nyohleonard-nlktech/image_editor.git
 cd image_editor
-
 python -m venv .venv
 ```
 
 Activate the environment:
-
 ```bash
 # macOS / Linux
 source .venv/bin/activate
@@ -38,38 +30,22 @@ source .venv/bin/activate
 .venv\Scripts\Activate.ps1
 ```
 
-Install Pillow:
-
+Install and run:
 ```bash
 python -m pip install --upgrade pip
 pip install Pillow
-```
-
-## Run
-
-```bash
 python image_editor.py
 ```
 
-## How to use
+## Usage
+1. Select Open Image.
+2. Adjust the available controls.
+3. Apply a filter or add text.
+4. Select Save Image and choose an output path.
 
-1. Choose **Open Image** and select a supported image file.
-2. Adjust the available sliders to change the image.
-3. Select a filter to apply an effect.
-4. Add text and choose a color where supported.
-5. Choose **Save Image** and export the result.
+## Implementation
+The current application logic is concentrated in image_editor.py. The PixelStudio class builds the Tkinter interface and manages the original image, working image, preview, and editing actions.
 
-## Code organization
+This is a desktop application, not a web service. Large images may require substantial memory. Keep an untouched copy of important source images.
 
-The current application logic is concentrated in `image_editor.py`. The `PixelStudio` class builds the Tkinter interface and manages the original image, working image, preview, and editing actions.
-
-## Limitations
-
-- This is a desktop application, not a web service.
-- Large images may require substantial memory.
-- Font availability can vary across operating systems.
-- Keep an untouched copy of important source images.
-
-## License
-
-No license file is currently present. All rights reserved unless an explicit license is added.
+No license file is present. All rights reserved unless an explicit license is added.
